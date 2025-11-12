@@ -52,35 +52,46 @@ You will need a local server environment. **XAMPP** is highly recommended.
 * [Download XAMPP](https://www.apachefriends.org/index.html) (Make sure it includes PHP, Apache, and MySQL).
 
 ### 2. Installation
-1.  **Clone the repository** (or download the ZIP and extract it) into your `htdocs` folder:
-    ```sh
-    cd C:\xampp\htdocs
-    git clone [https://github.com/YOUR_USERNAME/final project.git](https://github.com/YOUR_USERNAME/final project.git)
-    ```
-    (If you downloaded a ZIP, just rename the extracted folder to `final project`)
+1.  **Clone the repository** (or download the ZIP and extract it) into your `htdocs` folder:
+    ```sh
+    cd C:\xampp\htdocs
+    git clone [https://github.com/YOUR_USERNAME/final](https://github.com/YOUR_USERNAME/final) project.git
+    ```
+    (If you downloaded a ZIP, just rename the extracted folder to `final project`)
 
-2.  **Start XAMPP:** Open the XAMPP Control Panel and start the **Apache** and **MySQL** services.
+2.  **Start XAMPP:** Open the XAMPP Control Panel and start the **Apache** and **MySQL** services.
 
-3.  **Create the Database:**
-    * Open your browser and go to `http://localhost/phpmyadmin/`.
-    * Click on the **"Databases"** tab.
-    * Create a new database and name it `kindbite`.
-    * Click on the new `kindbite` database in the left sidebar.
-    * Click the **"Import"** tab.
-    * Click "Choose File" and select the `kindbite.sql` file included in this project.
-    * Scroll down and click **"Import"**. This will create all the necessary tables.
+3.  **Create the Database:**
+    * Open your browser and go to `http://localhost/phpmyadmin/`.
+    * Click on the **"Databases"** tab.
+    * Create a new database and name it `kindbite`.
+    * Click on the new `kindbite` database in the left sidebar.
+    * Click the **"Import"** tab.
+    * Click "Choose File" and select the `kindbite.sql` file included in this project.
+    * Scroll down and click **"Import"**. This will create all the necessary tables.
 
-4.  **Configure API Keys (Optional):**
-    * The Geocoding feature (for the map) is currently removed. To re-add it, you would need an API key from a service like OpenWeatherMap and insert it into `donate.php`.
+4.  **Configure API Keys (Optional):**
+    * The Geocoding feature (for the map) is currently removed. To re-add it, you would need an API key from a service like OpenWeatherMap and insert it into `donate.php`.
 
-### 3. Usage
-Once set up, you can access the site from your browser.
+### 3. Accessing the Site
+Once set up, you can access the site from your browser:
 
 * **User/Donor/Requester Site:**
-    * `http://localhost/final project/home1.php`
+    * `http://localhost/final project/home1.php`
 * **Admin Login:**
-    * `http://localhost/final project/login.php?type=admin`
-    * **Default Admin:** You can create an admin account by registering a new user and then manually changing their `role` in the `users` table from "user" to "admin" in phpMyAdmin.
+    * `http://localhost/final project/login.php?type=admin`
 
-##  License
+### 4. Creating an Admin Account
+After you have imported the database, you will not have an admin account. Follow these simple steps to create one:
+
+1.  **Register a New User:** Go to your project's `register.php` page (`http://localhost/final project/register.php`) and create a new, normal user account (e.g., `myadmin`, `admin@test.com`, `adminpass123`).
+2.  **Open phpMyAdmin:** Go to `http://localhost/phpmyadmin/` and select your `kindbite` database.
+3.  **Find Your User:** Click on the `users` table. Find the user you just registered.
+4.  **Edit the User:** Click the **"Edit"** button for that user's row.
+5.  **Change the Role:** Find the `role` column. Change the value from `user` to **`admin`**.
+6.  **Save:** Scroll to the bottom and click the "Go" button to save.
+
+You can now log in to the admin panel using the credentials you just created.
+
+## License
 This project is licensed under the MIT License.
