@@ -92,20 +92,20 @@ CREATE TABLE `donations` (
 
 INSERT INTO `donations` (`id`, `donor_id`, `requester_id`, `food_name`, `quantity`, `food_type`, `expiry_date`, `pickup_location`, `description`, `contact`, `image`, `status`, `created_at`, `updated_at`) VALUES
 (1, 7, NULL, 'rice', '12', 'Cooked Meals', '2025-10-10 21:21:00', 'thaltej', 'store in fridge', '83733537363', NULL, 'active', '2025-10-09 15:54:22', '2025-10-09 15:54:22'),
-(2, 2, NULL, 'rice', '3', 'Bakery Items', '2025-10-18 02:08:00', 'thaltej', 'dggdgfs', '9328015621', NULL, 'active', '2025-10-09 17:33:50', '2025-10-09 17:33:50'),
-(3, 5, NULL, 'dal', '10', 'Cooked Meals', '2025-10-11 09:46:00', 'thaltej', 'store in fride\r\n', '0987654321', NULL, 'completed', '2025-10-10 04:16:49', '2025-10-10 12:08:12'),
+(2, 2, NULL, 'rice', '3', 'Bakery Items', '2025-10-18 02:08:00', 'thaltej', 'dggdgfs', '9326075621', NULL, 'active', '2025-10-09 17:33:50', '2025-10-09 17:33:50'),
+(3, 5, NULL, 'dal', '10', 'Cooked Meals', '2025-10-11 09:46:00', 'thaltej', 'store in fride\r\n', '8987654321', NULL, 'completed', '2025-10-10 04:16:49', '2025-10-10 12:08:12'),
 (4, 5, NULL, 'khichdi', '50 packets', 'Packaged Food', '2025-10-12 10:14:00', 'vastrapur', 'for best keep away from direct sunlight', '1111111111', 'uploads/1760071582_Screenshot 2025-10-09 221419.png', 'completed', '2025-10-10 04:46:22', '2025-10-10 12:08:00'),
 (5, 11, NULL, 'pav bhaji', '5 plates', 'Cooked Meals', '2025-10-12 09:09:00', 'thaltej', 'nothing', '9327506700', 'uploads/1760154023_Screenshot 2025-10-09 223836.png', 'active', '2025-10-11 03:40:23', '2025-10-11 03:40:23'),
 (6, 12, 13, 'rotlo', '1', 'Cooked Meals', '2025-11-20 23:47:00', 'thaltej', 'only for 1 day', '9328015621', 'uploads/1762971472_Screenshot 2025-10-31 152150.png', 'claimed', '2025-11-12 18:17:52', '2025-11-12 18:19:32'),
-(7, 12, 13, 'shake', '1', 'Beverages', '2025-11-14 00:04:00', 'singapore', 'only for 1 day', '9328015621', 'uploads/1762972512_Screenshot 2025-10-31 152150.png', 'claimed', '2025-11-12 18:35:12', '2025-11-12 18:35:35'),
-(8, 13, NULL, 'ice cream', '2', 'Beverages', '2025-11-13 00:53:00', 'denmark', 'vanilla', '9328015621', 'uploads/1762975427_Screenshot 2025-10-31 152150.png', 'active', '2025-11-12 19:23:47', '2025-11-12 19:23:47'),
-(9, 13, 12, 'ice cream', '2', 'Beverages', '2025-11-13 00:54:00', 'thaltej', 'chocolate', '9328015621', 'uploads/1762975495_Screenshot 2025-10-31 152227.png', 'claimed', '2025-11-12 19:24:55', '2025-11-12 19:25:35'),
-(10, 12, NULL, 'pav bhaji', '100', 'Packaged Food', '2025-11-13 01:03:00', 'thaltej', 'very good condition', '9328015621', 'uploads/1762976049_Screenshot 2025-10-31 152326.png', 'active', '2025-11-12 19:34:09', '2025-11-12 19:34:09'),
-(11, 13, NULL, 'aloo paratha', '2', 'Cooked Meals', '2025-11-26 01:09:00', 'thaltej', 'aloo', '9328015621', NULL, 'active', '2025-11-12 19:39:28', '2025-11-12 19:39:28'),
-(12, 13, NULL, 'bhajiya', '2', 'Cooked Meals', '2025-11-13 01:28:00', 'Canada', 'brown', '9328015621', 'uploads/1762977529_Screenshot 2025-10-31 152227.png', 'active', '2025-11-12 19:58:49', '2025-11-12 19:58:49'),
-(13, 13, NULL, 'coffee', '2', 'Beverages', '2025-11-19 01:30:00', 'satellite', 'black coffee', '9328015621', NULL, 'active', '2025-11-12 20:00:39', '2025-11-12 20:00:39'),
-(14, 13, NULL, 'bread', '10', 'Bakery Items', '2025-11-20 01:32:00', 'Satellite, Ahmedabad', 'brown bread', '9328015621', 'uploads/1762977791_Screenshot 2025-10-31 152150.png', 'active', '2025-11-12 20:03:11', '2025-11-12 20:03:11'),
-(15, 13, 12, 'puri', '100', 'Cooked Meals', '2025-11-20 01:39:00', 'London', 'yellow puri', '9328015621', 'uploads/1762978316_Screenshot 2025-10-31 152227.png', 'completed', '2025-11-12 20:11:56', '2025-11-12 21:01:18');
+(7, 12, 13, 'shake', '1', 'Beverages', '2025-11-14 00:04:00', 'singapore', 'only for 1 day', '9358015621', 'uploads/1762972512_Screenshot 2025-10-31 152150.png', 'claimed', '2025-11-12 18:35:12', '2025-11-12 18:35:35'),
+(8, 13, NULL, 'ice cream', '2', 'Beverages', '2025-11-13 00:53:00', 'denmark', 'vanilla', '9328315921', 'uploads/1762975427_Screenshot 2025-10-31 152150.png', 'active', '2025-11-12 19:23:47', '2025-11-12 19:23:47'),
+(9, 13, 12, 'ice cream', '2', 'Beverages', '2025-11-13 00:54:00', 'thaltej', 'chocolate', '9328315611', 'uploads/1762975495_Screenshot 2025-10-31 152227.png', 'claimed', '2025-11-12 19:24:55', '2025-11-12 19:25:35'),
+(10, 12, NULL, 'pav bhaji', '100', 'Packaged Food', '2025-11-13 01:03:00', 'thaltej', 'very good condition', '9628815621', 'uploads/1762976049_Screenshot 2025-10-31 152326.png', 'active', '2025-11-12 19:34:09', '2025-11-12 19:34:09'),
+(11, 13, NULL, 'aloo paratha', '2', 'Cooked Meals', '2025-11-26 01:09:00', 'thaltej', 'aloo', '9328015123', NULL, 'active', '2025-11-12 19:39:28', '2025-11-12 19:39:28'),
+(12, 13, NULL, 'bhajiya', '2', 'Cooked Meals', '2025-11-13 01:28:00', 'Canada', 'brown', '9328015456', 'uploads/1762977529_Screenshot 2025-10-31 152227.png', 'active', '2025-11-12 19:58:49', '2025-11-12 19:58:49'),
+(13, 13, NULL, 'coffee', '2', 'Beverages', '2025-11-19 01:30:00', 'satellite', 'black coffee', '9328015123', NULL, 'active', '2025-11-12 20:00:39', '2025-11-12 20:00:39'),
+(14, 13, NULL, 'bread', '10', 'Bakery Items', '2025-11-20 01:32:00', 'Satellite, Ahmedabad', 'brown bread', '9328015735', 'uploads/1762977791_Screenshot 2025-10-31 152150.png', 'active', '2025-11-12 20:03:11', '2025-11-12 20:03:11'),
+(15, 13, 12, 'puri', '100', 'Cooked Meals', '2025-11-20 01:39:00', 'London', 'yellow puri', '9328015987', 'uploads/1762978316_Screenshot 2025-10-31 152227.png', 'completed', '2025-11-12 20:11:56', '2025-11-12 21:01:18');
 
 --
 -- Triggers `donations`
@@ -275,8 +275,8 @@ CREATE TABLE `requests` (
 
 INSERT INTO `requests` (`id`, `requester_id`, `donor_id`, `food_type`, `quantity`, `urgency`, `reason`, `delivery_location`, `contact`, `notes`, `status`, `created_at`, `updated_at`) VALUES
 (1, 7, NULL, 'Cooked Meals', '10', 'High', 'Orphanage', 'gurukul', '2345686758', 'disposable spoons', '', '2025-10-09 15:50:46', '2025-10-09 15:55:47'),
-(2, 2, NULL, 'Fruits & Vegetables', '6', 'Medium', 'Orphanage', 'thaltej', '9328015621', 'ffgdfgf', '', '2025-10-09 17:48:09', '2025-10-10 04:17:49'),
-(3, 2, NULL, 'Cooked Meals', '56', 'Medium', 'Orphanage', 'thaltej', '9328015621', 'dfgdfgfsgssgsgsdgds', '', '2025-10-09 18:01:54', '2025-10-09 18:38:20'),
+(2, 2, NULL, 'Fruits & Vegetables', '6', 'Medium', 'Orphanage', 'thaltej', '9328012621', 'ffgdfgf', '', '2025-10-09 17:48:09', '2025-10-10 04:17:49'),
+(3, 2, NULL, 'Cooked Meals', '56', 'Medium', 'Orphanage', 'thaltej', '9328062221', 'dfgdfgfsgssgsgsdgds', '', '2025-10-09 18:01:54', '2025-10-09 18:38:20'),
 (4, 5, NULL, 'Fruits & Vegetables', '2kg', 'High', 'Orphanage', 'navrangpura', '0000000000', '....', '', '2025-10-10 04:18:37', '2025-10-11 04:43:42'),
 (5, 5, NULL, 'Packaged Food', '50 packets', 'Medium', '', '', '', NULL, 'approved', '2025-10-10 06:14:30', '2025-10-10 12:08:33'),
 (6, 5, NULL, 'Packaged Food', '50 packets', 'Medium', '', '', '', NULL, 'fulfilled', '2025-10-10 11:54:47', '2025-10-10 12:08:25'),
@@ -417,17 +417,17 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `username`, `email`, `phone`, `password`, `role`, `created_at`, `reset_token`, `reset_token_expires`, `is_banned`) VALUES
-(1, 'test', 'test@army.com', '9328015621', '$2y$10$HwFmY5YbJNUxanh/1wGkUu2Fm3C6FihhTORpZldsVad8MinreqBje', 'user', '2025-10-09 12:18:22', NULL, NULL, 0),
+(1, 'test', 'test@army.com', '9328555621', '$2y$10$HwFmY5YbJNUxanh/1wGkUu2Fm3C6FihhTORpZldsVad8MinreqBje', 'user', '2025-10-09 12:18:22', NULL, NULL, 0),
 (2, 'maitri.ganatra', 'maitri10@gmail.com', '9328015621', '$2y$10$tPB2PFIpo2hlBhfAgp7WR.5IOY59KVhX92pW94pDp733H8iFVzVge', 'user', '2025-10-09 12:22:16', NULL, NULL, 0),
-(4, 'mithu', 'mithu@gmail.com', '9328015621', '$2y$10$yeo0dcMV5Qmd811XQNle0.uON3XT0W7J7jvdNh1DmkxuT8uYYpsXW', 'user', '2025-10-09 12:27:39', NULL, NULL, 0),
-(5, 'mishri', 'mishri@gmail.com', '9328015621', '$2y$10$pqoYvYvnezD/7ZUgVClmtOygWjREWNkeh2zBj3QK11y90won0Y6wW', 'user', '2025-10-09 12:33:19', NULL, NULL, 0),
+(4, 'mithu', 'mithu@gmail.com', '9328188621', '$2y$10$yeo0dcMV5Qmd811XQNle0.uON3XT0W7J7jvdNh1DmkxuT8uYYpsXW', 'user', '2025-10-09 12:27:39', NULL, NULL, 0),
+(5, 'mishri', 'mishri@gmail.com', '9888015621', '$2y$10$pqoYvYvnezD/7ZUgVClmtOygWjREWNkeh2zBj3QK11y90won0Y6wW', 'user', '2025-10-09 12:33:19', NULL, NULL, 0),
 (6, 'riya ', 'riya@gmail.com', '83478324247', '$2y$10$Mcaqhx0i8AInXbRNCdLx5u9n4Uq.XLfRoOkHe0VNQ.ZnJExYCU2wO', 'user', '2025-10-09 13:22:02', NULL, NULL, 0),
 (7, 'shreeanshi', 'shreeanshi@gmail.com', '63736474744', '$2y$10$noUyplnmUW5U97QQTSoIu.UEc8vbWiExO2uxSe50fSsBa5eFHYg6a', 'user', '2025-10-09 14:23:56', NULL, NULL, 1),
 (8, 'diya', 'diya@gmail.com', '21837272472748', '$2y$10$Pr8XGeM1yGf71Ox5d3qBnOKAbxXQUEPc1U2TgOOuQZaXpjiWw2mJ6', 'user', '2025-10-09 16:36:33', NULL, NULL, 0),
 (9, 'Admin', 'admin@kindbite', '', '$2y$10$1sMYW3penyLttxfY3nbr0.MPTNIqBrOnWZKZQ.l7LVS3Qr7cX0NCe', 'admin', '2025-10-10 04:13:13', NULL, NULL, 0),
 (11, 'chandan', 'chandan@gmail.com', '9327506700', '$2y$10$JY3SFteWV8tnhXh6O4v7L.JpzUO8Qe06k8QdT/.D9EwDzxQRTdITy', 'user', '2025-10-11 03:38:20', NULL, NULL, 0),
-(12, 'maitri', 'maitri@gmail.com', '9328015621', '$2y$10$830EXh3EcQErgz1OwsekdeOzx2hSyZEwcP1xgPj0mxHL5jaj0cP0a', 'user', '2025-11-12 18:17:06', '30b9eb3f15c3e7950a10095a695ee6990b864b6f1a138c7608987a7f94e77e3f', '2025-11-12 20:43:24', 0),
-(13, 'himani', 'himu@123', '9328015621', '$2y$10$RnkNonk5Sl5QYRslFgU8vO6En/MOAa7adePXVdyxJ0GlAbY.gVqW.', 'user', '2025-11-12 18:19:16', NULL, NULL, 0);
+(12, 'maitri', 'maitri@gmail.com', '9328055521', '$2y$10$830EXh3EcQErgz1OwsekdeOzx2hSyZEwcP1xgPj0mxHL5jaj0cP0a', 'user', '2025-11-12 18:17:06', '30b9eb3f15c3e7950a10095a695ee6990b864b6f1a138c7608987a7f94e77e3f', '2025-11-12 20:43:24', 0),
+(13, 'himani', 'himu@123', '9322225621', '$2y$10$RnkNonk5Sl5QYRslFgU8vO6En/MOAa7adePXVdyxJ0GlAbY.gVqW.', 'user', '2025-11-12 18:19:16', NULL, NULL, 0);
 
 -- --------------------------------------------------------
 
@@ -645,3 +645,4 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
